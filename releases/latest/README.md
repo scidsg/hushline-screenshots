@@ -1,6 +1,6 @@
 # Screenshot Set: v0.7.36
 
-Captured: 2026-11-05T22:15:27.925Z
+Captured: 2026-12-01T17:14:26.720Z
 
 | Scene | Path | Session | Viewport | Theme | Mode | File |
 | --- | --- | --- | --- | --- | --- | --- |
